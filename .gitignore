@@ -1,0 +1,31 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+*.log
+*.binlog
+
+# Backup & temp
+*.tmp
+*.bak
+*.Backup
+*.old
+
+# Configuration locale
+*.local.json
+*.config.local
+*.env
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Release scripts (si tu veux garder release.bat, retire cette ligne)
+*.bat
