@@ -1,0 +1,37 @@
+{
+  "server.started": "Serveur démarré sur {0}",
+  "server.overlay_url": "Overlay disponible sur {0}",
+
+  "config.loaded": "Configuration chargée.",
+  "config.created_default": "Configuration par défaut créée : {0}",
+  "config.read_error": "Erreur de lecture de la config : {0}",
+  "config.reload_success": "Config rechargée et overlay_chat.html régénéré.",
+  "config.reload_error": "Erreur lors du rechargement : {0}",
+
+  "config.display.header":            "--- Configuration chargée ------------",
+  "config.display.port":              "  Port      : {0}",
+  "config.display.message_duration":  "  Durée     : {0} s  (masquage automatique après ce délai)",
+  "config.display.message_duration_never": "  Durée     : jamais  (les messages restent en permanence)",
+  "config.display.append_direction":  "  Direction : {0}      (\"bottom\" = nouveaux messages en bas | \"top\" = en haut)",
+  "config.display.show_platform":     "  Plateforme: {0}   (afficher l'icône de plateforme sur les messages)",
+  "config.display.ignored_users":     "  Ignorés   : {0}",
+  "config.display.ignored_users_none":"  Ignorés   : aucun",
+  "config.display.bg_global":         "  Fond page : #{0}, Opacité {1}  (fond de la page)",
+  "config.display.bg_message":        "  Fond msg  : #{0}, Opacité {1}  (fond de chaque message)",
+  "config.display.footer":            "--------------------------------------",
+
+  "config.invalid.append_direction":  "  [!] Valeur invalide pour AppendDirection : \"{0}\".\n      Valeurs acceptées :\n        \"bottom\" -> nouveaux messages en bas\n        \"top\"    -> nouveaux messages en haut\n      Réinitialisé à la valeur par défaut : \"bottom\".",
+  "config.invalid.port":             "  [!] Valeur invalide pour Port : {0}.\n      Doit être un nombre entre 1 et 65535.\n      Réinitialisé à la valeur par défaut : 5054.",
+  "config.invalid.message_duration":  "  [!] Valeur invalide pour MessageDisplayDuration : {0}.\n      Valeurs acceptées :\n        -1       -> les messages ne disparaissent jamais\n        > 0 (s)  -> les messages disparaissent après ce nombre de secondes\n      Réinitialisé à la valeur par défaut : 10.",
+  "config.invalid.bg_color":          "  [!] Valeur invalide pour {0}.Color : \"{1}\". Doit être une couleur hex à 6 chiffres (ex. \"FF0000\"). Réinitialisé à : \"{2}\".",
+  "config.invalid.bg_opacity":        "  [!] Valeur invalide pour {0}.Opacity : {1}. Doit être entre 0.0 (transparent) et 1.0 (opaque). Réinitialisé à : {2}.",
+
+  "html.generated": "overlay_chat.html généré.",
+  "html.base_missing": "Fichier base introuvable : {0}",
+
+  "http.unsupported_method": "Méthode HTTP non supportée.",
+  "http.get_unknown_route": "Route GET non reconnue.",
+  "http.post_unknown_route": "Route POST non reconnue.",
+  "http.internal_error": "Erreur interne : {0}",
+  "http.overlay_missing": "<html><body>overlay_chat.html introuvable. Lancez d'abord le serveur.</body></html>"
+}

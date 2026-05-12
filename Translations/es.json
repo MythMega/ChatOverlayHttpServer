@@ -1,0 +1,37 @@
+{
+  "server.started": "Servidor iniciado en {0}",
+  "server.overlay_url": "Overlay disponible en {0}",
+
+  "config.loaded": "Configuración cargada.",
+  "config.created_default": "Configuración por defecto creada: {0}",
+  "config.read_error": "Error al leer la configuración: {0}",
+  "config.reload_success": "Configuración recargada y overlay_chat.html regenerado.",
+  "config.reload_error": "Error al recargar: {0}",
+
+  "config.display.header":            "--- Configuración cargada ------------",
+  "config.display.port":              "  Puerto    : {0}",
+  "config.display.message_duration":  "  Duración  : {0} s  (ocultado automático tras este tiempo)",
+  "config.display.message_duration_never": "  Duración  : nunca  (los mensajes permanecen siempre)",
+  "config.display.append_direction":  "  Dirección : {0}      (\"bottom\" = mensajes nuevos abajo | \"top\" = arriba)",
+  "config.display.show_platform":     "  Plataforma: {0}   (mostrar icono de plataforma en los mensajes)",
+  "config.display.ignored_users":     "  Ignorados : {0}",
+  "config.display.ignored_users_none":"  Ignorados : ninguno",
+  "config.display.bg_global":         "  Fondo pag : #{0}, Opacidad {1}  (fondo de página)",
+  "config.display.bg_message":        "  Fondo msg : #{0}, Opacidad {1}  (fondo de cada mensaje)",
+  "config.display.footer":            "--------------------------------------",
+
+  "config.invalid.append_direction":  "  [!] Valor inválido para AppendDirection: \"{0}\".\n      Valores aceptados:\n        \"bottom\" -> mensajes nuevos aparecen abajo\n        \"top\"    -> mensajes nuevos aparecen arriba\n      Restablecido al valor por defecto: \"bottom\".",
+  "config.invalid.port":             "  [!] Valor inválido para Port: {0}.\n      Debe ser un número entre 1 y 65535.\n      Restablecido al valor por defecto: 5054.",
+  "config.invalid.message_duration":  "  [!] Valor inválido para MessageDisplayDuration: {0}.\n      Valores aceptados:\n        -1       -> los mensajes nunca desaparecen\n        > 0 (s)  -> los mensajes desaparecen tras este número de segundos\n      Restablecido al valor por defecto: 10.",
+  "config.invalid.bg_color":          "  [!] Valor inválido para {0}.Color: \"{1}\". Debe ser un color hex de 6 dígitos (ej. \"FF0000\"). Restablecido a: \"{2}\".",
+  "config.invalid.bg_opacity":        "  [!] Valor inválido para {0}.Opacity: {1}. Debe estar entre 0.0 (transparente) y 1.0 (opaco). Restablecido a: {2}.",
+
+  "html.generated": "overlay_chat.html generado.",
+  "html.base_missing": "Archivo base no encontrado: {0}",
+
+  "http.unsupported_method": "Método HTTP no soportado.",
+  "http.get_unknown_route": "Ruta GET no reconocida.",
+  "http.post_unknown_route": "Ruta POST no reconocida.",
+  "http.internal_error": "Error interno: {0}",
+  "http.overlay_missing": "<html><body>overlay_chat.html no encontrado. Inicie primero el servidor.</body></html>"
+}

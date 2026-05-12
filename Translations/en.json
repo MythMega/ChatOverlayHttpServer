@@ -1,0 +1,37 @@
+{
+  "server.started": "Server started on {0}",
+  "server.overlay_url": "Overlay available at {0}",
+
+  "config.loaded": "Configuration loaded.",
+  "config.created_default": "Default configuration created: {0}",
+  "config.read_error": "Error reading config: {0}",
+  "config.reload_success": "Config reloaded and overlay_chat.html regenerated.",
+  "config.reload_error": "Reload error: {0}",
+
+  "config.display.header":            "--- Loaded configuration -------------",
+  "config.display.port":              "  Port      : {0}",
+  "config.display.message_duration":  "  Duration  : {0} s  (auto-hide after this delay)",
+  "config.display.message_duration_never": "  Duration  : never  (messages stay permanently)",
+  "config.display.append_direction":  "  Direction : {0}      (\"bottom\" = new messages at bottom | \"top\" = at top)",
+  "config.display.show_platform":     "  Platform  : {0}   (show platform icon on each message)",
+  "config.display.ignored_users":     "  Ignored   : {0}",
+  "config.display.ignored_users_none":"  Ignored   : none",
+  "config.display.bg_global":         "  Global bg : #{0}, Opacity {1}  (page background)",
+  "config.display.bg_message":        "  Msg bg    : #{0}, Opacity {1}  (individual message background)",
+  "config.display.footer":            "--------------------------------------",
+
+  "config.invalid.append_direction":  "  [!] Invalid AppendDirection: \"{0}\".\n      Accepted values:\n        \"bottom\" -> new messages appear at the bottom\n        \"top\"    -> new messages appear at the top\n      Reset to default: \"bottom\".",
+  "config.invalid.port":             "  [!] Invalid Port: {0}.\n      Must be a number between 1 and 65535.\n      Reset to default: 5054.",
+  "config.invalid.message_duration":  "  [!] Invalid MessageDisplayDuration: {0}.\n      Accepted values:\n        -1       -> messages never disappear\n        > 0 (s)  -> messages disappear after this number of seconds\n      Reset to default: 10.",
+  "config.invalid.bg_color":          "  [!] Invalid {0}.Color: \"{1}\". Must be a 6-digit hex color (e.g. \"FF0000\"). Reset to: \"{2}\".",
+  "config.invalid.bg_opacity":        "  [!] Invalid {0}.Opacity: {1}. Must be between 0.0 (transparent) and 1.0 (opaque). Reset to: {2}.",
+
+  "html.generated": "overlay_chat.html generated.",
+  "html.base_missing": "Base file not found: {0}",
+
+  "http.unsupported_method": "Unsupported HTTP method.",
+  "http.get_unknown_route": "Unknown GET route.",
+  "http.post_unknown_route": "Unknown POST route.",
+  "http.internal_error": "Internal error: {0}",
+  "http.overlay_missing": "<html><body>overlay_chat.html not found. Start the server first.</body></html>"
+}

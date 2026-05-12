@@ -1,0 +1,6 @@
+{
+  "MessageDisplayDuration": 10000,
+  "AppendDirection": "bottom",
+  "ShowPlatform": true,
+  "IgnoredUsers": []
+}
